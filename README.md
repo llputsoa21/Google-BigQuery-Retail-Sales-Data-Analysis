@@ -1,5 +1,7 @@
 # Retail Sales Analysis – Google BigQuery
 
+Review my Dashboard: https://theretailfloor.lovable.app/
+
 ## Project Overview
 This project analyses a retail sales dataset using **Google BigQuery** and SQL to extract meaningful business insights. The goal is to demonstrate practical SQL skills while answering common business questions related to sales performance, customer behaviour, and product trends.
 
